@@ -1,106 +1,161 @@
 # Features
 
-Reclaim your time and attention. Build attentional habits that support deep work and meaningful focus. Polaris Focus™ helps you create space for presence, free from the pressure of countdowns and productivity metrics.
+A companion for your focus, not a timer. Polaris Focus™ 2 brings modes for deep work, meditation and sleep, scenes instead of countdowns, and a short check-in that helps you see what works for you.
 
-## How It Works
+## Modes
 
-### Focus, Without the Noise
+### Three Modes, One Sky
 
-**Stay focused without urgency.**  
-Polaris supports deep focus without aggressive timers or alerts. You stay immersed without feeling rushed or monitored.
+Each mode colors the sky its own way and keeps one setting that matters for it. Switch any time; your asteroid stays with you.
 
-**Work with your natural rhythm.**  
-Instead of forcing productivity, Polaris helps you align with how your attention naturally ebbs and returns.
+**Focus and deep work** (*Rise*)  
+Your asteroid climbs through drifting clouds while the stars stream past. It breaks apart as you go, so a glance tells you you're most of the way there, without a number.  
+**Do not disturb:** notifications stay quiet while the session runs, and come back when it ends.
 
-**Reduce mental noise.**  
-By removing unnecessary decisions and interruptions, Polaris frees cognitive space so your attention stays where you choose.
+**Meditation and breathing** (*Follow*)  
+The sky opens out from the centre and you drift slowly through moon-white clouds behind your asteroid. No timer to watch.  
+**Breathing cues:** a soft ring grows and shrinks above the scene: breathe in, breathe out. With Reduce Motion on, only the words change.
 
-**Build focus as a habit.**  
-Over time, Polaris helps you strengthen attention in a sustainable way – supporting better work, study, and creative flow.
+**Relaxation and sleep** (*Clouds*)  
+Soft clouds change shape slowly and the whole scene dims as you go. Made to be looked at less and less.  
+**Sleep timer:** when the session ends, or after 15 or 30 minutes, the sound fades and the screen goes dark. Your check-in waits for the next time you open the app.
 
-**Stay present, not just productive.**  
-Polaris supports getting things done, but its deeper purpose is helping you stay present with your time and effort.
+### Ambient Sound
 
-Focus without urgency or pressure.
+Three tracks for every mode. Every mode opens with a sound from deep space, with two more beside it. Each mode remembers its own track, and sound can be changed or turned off from the session menu or Settings.
 
-## Core Features
+## Sessions
 
-### Designed For Presence
+### Pick a Size, Not a Time
 
-**Symbolic Sessions**  
-Session scales adapt to your rhythm. Choose from XS to Mega. Each unfolds naturally without rigid countdowns.
+Every session ends within a minute or two of its size. The app shows a range, never a countdown, so a wandering mind can come back without checking the clock.
 
-**Visual Chronoscape**  
-A gentle progress view that eases urgency. Watch an asteroid dissolve into calm presence instead of racing against time.
+| Size | Length |
+|---|---|
+| XS | about 5 min |
+| S | about 15 min |
+| M | about 25 min |
+| L | about 45 min |
+| XL | about 60 min |
+| Ω | your session, 1–120 min |
 
-**No Metrics, No Streaks**  
-Focus is a practice, not a performance. Polaris removes streaks, scores, and tracking so you can work without pressure.
+### Real Asteroids
 
-**ADHD & Neurodivergence Friendly**  
-Created with different minds in mind. Flexible pacing, minimal distraction, and design that supports varied focus patterns.
+Six meteorites from NASA's Antarctic collection. Each one is a 3D scan of a real rock, with its own story. Pick one and it stays yours until you change it. All six are there from day one: MIL 15307, GRO 17102, MIL 090036, GRO 17176, ALH 84001 and RBT 04261.
+
+### The Session Menu
+
+Tap anywhere during a session to see roughly when it ends (shown as a range, never a countdown), change the sound, or stop early. Stopping early still counts: it goes straight to your check-in.
+
+## Reflect
+
+### One Question After Every Session
+
+Polaris never tells you how well you focused. It asks, in the words of the mode, and helps you notice what supports your attention.
+
+- **Focus:** Did you feel focused?
+- **Meditation:** Were you able to settle into the practice?
+- **Relaxation:** Did you feel more relaxed afterward?
+
+Then, if you like: what helped, or what got in the way? Select any that apply. That's all.
+
+## Journal
+
+### One Prompt at a Time
+
+A reason to open Polaris on a quiet day. Each entry starts with one question, such as *What deserves your attention today?* No count of days, no message about a missed one.
+
+- **Today's journal:** answer one prompt, skip the next. Come back and edit it the same day.
+- **All entries:** a simple timeline by week, next to the sessions you ran that day.
+- **Saved quotes:** keep the lines from The Focus Group that stay with you, and search every past issue.
+
+Journal entries stay in your account and are never shared with the Polaris team.
+
+## Your Polaris
+
+### Your Own History, in One View
+
+Sessions over the last 14 days or all time, how they felt, what helps, how your recall changes, and Your Focus Journey.
+
+**Recall, once a day**  
+A 20-second memory game after your first session: patterns, colors or stars. Skip it any day, or turn it off.
+
+**Reminders**  
+Several a day if you like, each with its own time, mode and days. And a gentle journal nudge: "A moment to reflect?"
+
+### Your Focus Journey
+
+Participation, not performance. Trophies recognise what you did, never how well you did it. No streak counters, no points, nothing locked behind them. Every mode, asteroid and feature is there from day one.
+
+| Family | Shape | Recognises |
+|---|---|---|
+| Rhythm | Circle | Returning, pausing, journaling and making space for yourself |
+| Exploration | Triangle | Trying new modes and discovering features |
+| Focus | Diamond | Completed sessions and learning about your concentration |
 
 ## Use Cases
 
-### Your Day with Polaris
-
 **Work and Study**  
-Protect long stretches of concentration for writing, design, coding, research, or problem-solving. Create in uninterrupted flow.
+Protect long stretches of concentration for writing, design, coding, research, or problem-solving.
 
-**Reflection and Meditation**  
-Hold space for clarity, thought, and mindfulness. Reflect and process without rushing or time pressure.
+**Meditation and Breathing**  
+Settle into a practice with a gentle breathing cue and no timer to watch.
 
-**Transition Between Tasks**  
-Step back into focus with intention. Transition smoothly between tasks and restore attention after meetings or interruptions.
+**Rest and Winding Down**  
+Slow scenes and soft sound to wind down, with a sleep timer that turns the screen off for you.
 
-**Procrastination**  
-Overcome resistance and start difficult tasks. Create a gentle entry point into work without the pressure of timers or deadlines.
+**Starting Difficult Tasks**  
+An XS session, about 5 minutes, is a gentle entry point on hard days, without the pressure of a countdown.
 
 ## People We Help
 
-### Focus for Complex, Meaningful Work
+### For Complex, Meaningful Work. And for Rest.
 
 **Creators and Writers**  
 Give your ideas the time and space they need. Enter flow and create without distraction or urgency.
 
-**Knowledge Workers and Professionals**  
-Sustain focus across projects, meetings, and shifting priorities. Find clarity in complex work without pressure from the clock.
+**Knowledge Workers**  
+Sustain focus across projects, meetings and shifting priorities, without pressure from the clock.
 
 **Students and Lifelong Learners**  
-Engage deeply with your studies or self-directed learning. Retain more by studying with presence rather than timer-driven stress.
+Study with presence rather than timer-driven stress, and notice what helps you learn.
 
 **Researchers and Problem-Solvers**  
-Think clearly and explore complexity with calm attention. Create space for breakthroughs without interruption.
+Think clearly and explore complexity with calm attention. Make space for breakthroughs.
+
+**ADHD and Neurodivergent Minds**  
+Many people with ADHD and other attentional differences tell us that a visual anchor without a countdown makes starting feel less overwhelming. Polaris is not a medical tool; it supports diverse focus styles.
 
 ## Design Philosophy
 
-Most focus apps optimize productivity through timers, streaks, or gamification. Polaris removes pressure and creates an environment of presence, not performance. It is designed as a quiet anchor for attention.
+Most focus apps optimize productivity through timers, streaks, or gamification. Polaris removes pressure and creates an environment of presence, not performance. It never tells you how well you focused. It helps you notice what supports your attention, what interrupts it, and how your experience changes over time.
 
 ## Questions, Answered
 
-**How does Polaris Focus™ work?**  
-Polaris represents time through dissolving asteroids. You choose a session size, and the asteroid gradually dissolves as you focus. This creates a sense of progress without urgency or countdowns.
+**How does a Polaris session work?**  
+Choose a mode, pick a size and launch. Your asteroid slowly breaks apart as the session runs, so you get a sense of progress without a countdown. When it ends, a soft glow opens and Polaris asks one question.
 
-**What types of sessions can I choose?**  
-Sessions range from XS to Mega. Each has an approximate time window with slight variation, so no two sessions feel exactly the same. This keeps your focus anchored without turning time into a race.
+**Why doesn't Polaris show minutes or a countdown?**  
+The more attention people give to time passing, the less is left for the task. A soft range lets you come back from a wandering thought without glancing at a clock.
 
-**Why doesn’t Polaris show minutes or countdowns?**  
-Traditional timers create stress and time anxiety. Polaris removes numbers and replaces them with symbolic time, giving you freedom from minute-tracking and a calmer path into flow.
+**What sizes can I choose?**  
+XS (about 5 minutes), S (15), M (25), L (45) and XL (60). Or set your own session (Ω) anywhere from 1 to 120 minutes.
 
-**What makes Polaris different from other focus apps?**  
-Most focus apps optimize productivity through timers, streaks, or gamification. Polaris removes pressure and creates an environment of presence, not performance. It is designed as a quiet anchor for attention.
+**Can I stop a session early?**  
+Yes. Tap anywhere during a session to open the session menu and stop. Stopping early still counts and goes straight to your check-in.
 
-**How does a session end?**  
-At the end of a session, a soft glow signals completion. Optional haptics add a gentle tactile cue, without alarms or disruption.
+**Does Polaris block apps?**  
+No. In Focus mode, Do not disturb keeps notifications quiet while a session runs and brings them back when it ends. Beyond that, you remain in charge of your environment.
 
-**Can Polaris help with ADHD or focus challenges?**  
-Yes. Many users with ADHD and other attentional differences find that the visual anchor reduces time anxiety. By removing countdowns, Polaris helps focus feel more approachable and less overwhelming.
+**What happens to my check-in answers and journal?**  
+Check-in answers are saved to Your Polaris so you can see what helps you over time. Journal entries stay in your account and are never shared with the team. See the [Privacy Policy](https://polarisfocus.com/privacy).
 
-**Can I use Polaris anywhere?**  
-Yes. Polaris works offline and requires no setup. Simply open the app, select a session, and begin.
+**Is Polaris free?**  
+Polaris starts with a free 3-day trial, then a single-tier subscription with no hidden upsells, managed through the App Store.
 
 **Need help getting started?**  
-Our team is here to help you begin and continue with clarity. Reach out for guidance, troubleshooting, or to share your experience.
+Visit the [Help Center](https://polarisfocus.com/support) or [contact us](https://polarisfocus.com/contact).
 
 ---
 
-**Learn more:** [About](ABOUT.md) | [Research](RESEARCH.md) | [Website](https://polarisfocus.com)
+**Learn more:** [About](ABOUT.md) | [Research](RESEARCH.md) | [Changelog](CHANGELOG.md) | [Website](https://polarisfocus.com/features)

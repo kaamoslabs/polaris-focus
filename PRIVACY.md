@@ -10,26 +10,29 @@ For complete information about how we collect, use, and protect your personal in
 
 **[polarisfocus.com/privacy](https://polarisfocus.com/privacy)**
 
-Or visit our main website at [polarisfocus.com](https://polarisfocus.com) and navigate to the Privacy Policy section.
+Related pages:
+- [Terms of Service](https://polarisfocus.com/terms)
+- [Cookie Policy](https://polarisfocus.com/cookies)
+- [Data Requests: Access, Correction, and Deletion](https://polarisfocus.com/data-request)
 
 ## Key Points
 
 This repository is maintained for trademark protection purposes only and does not collect any personal information.
 
-The Polaris Focus™ application has its own Privacy Policy that applies to:
-- Data collection and usage
-- Information sharing practices
-- User rights and choices
-- Security measures
-- International data transfers
+In the Polaris Focus™ 2 app, in short (the Privacy Policy is the authoritative source):
+- Polaris collects only the data it needs
+- An account is used to manage your subscription and keep your check-ins, journal entries, achievements and session history in Your Polaris
+- Check-in answers (mode, size, and what helped or got in the way) are shared with Kaamos Labs to improve Polaris; check-in notes are shared only if you turn on Share check-in notes
+- Journal entries are never shared with the Polaris team
+
+The app's Privacy Policy also covers information sharing practices, user rights and choices, security measures, and international data transfers.
 
 ## Contact
 
-If you have questions about our privacy practices, please contact us through [polarisfocus.com](https://polarisfocus.com).
+If you have questions about our privacy practices, please contact us through [polarisfocus.com/contact](https://polarisfocus.com/contact).
 
 ## Policy Updates
 
 Our Privacy Policy may be updated from time to time. We will notify users of any material changes through the application or via email if you have subscribed to updates.
 
 For the most current version of our Privacy Policy, please always refer to the policy hosted on our website.
-

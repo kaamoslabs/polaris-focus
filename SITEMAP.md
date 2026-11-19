@@ -2,38 +2,58 @@
 
 This document lists all public URLs for Polaris Focus™ to ensure consistent indexing by search engines and crawlers.
 
-**Last updated:** January 22, 2026
+**Last updated:** November 19, 2026
 
 ## Primary Website
 
-### Main Website
 - **https://polarisfocus.com** – Homepage
 
 ## Product Pages
 
-- **https://polarisfocus.com/features/** – Product features and capabilities
-- **https://polarisfocus.com/vision/** – Mission, manifesto, and vision
+- **https://polarisfocus.com/features** – Product features
+- **https://polarisfocus.com/features#modes** – Focus, Meditation, and Relaxation and sleep
+- **https://polarisfocus.com/features#sessions** – Sizes, real asteroids, and the session menu
+- **https://polarisfocus.com/features#reflect** – Check-ins
+- **https://polarisfocus.com/features#journal** – Journal
+- **https://polarisfocus.com/features#your-polaris** – Your Polaris and Your Focus Journey
+- **https://polarisfocus.com/focus-group** – The Focus Group newsletter
 
 ## Science & Research
 
-- **https://polarisfocus.com/science/** – Science overview and Attentional Design™
-- **https://polarisfocus.com/science/#key-findings** – Key research findings
-- **https://polarisfocus.com/science/#whitepaper** – Research whitepaper
-- **https://polarisfocus.com/science/#references** – Studies and citations
-
-## Support
-
-- **https://polarisfocus.com/support/** – Help center
-- **https://polarisfocus.com/contact/** – Contact support
-- **https://polarisfocus.com/press/** – Press inquiries
-- **https://polarisfocus.com/legal/privacy/** – Privacy policy
-- **https://polarisfocus.com/legal/terms/** – Terms of service
+- **https://polarisfocus.com/science** – Science overview and Attentional Design™
+- **https://polarisfocus.com/science#key-findings** – Key research findings
+- **https://polarisfocus.com/science#attentionaldesign** – ATTEND™ principles
+- **https://polarisfocus.com/science#whitepaper** – Whitepaper summary
+- **https://polarisfocus.com/science#references** – Literature map and citations
+- **https://polarisfocus.com/whitepaper** – Full whitepaper and audio version
 
 ## Vision & Company
 
-- **https://polarisfocus.com/vision/manifesto/** – Manifesto
-- **https://polarisfocus.com/vision/mission/** – Our mission
-- **https://polarisfocus.com/vision/founders/** – Founders Q&A
+- **https://polarisfocus.com/vision** – Vision
+- **https://polarisfocus.com/vision#manifesto** – Manifesto
+- **https://polarisfocus.com/vision#mission** – Our mission
+- **https://polarisfocus.com/vision#founders** – Founders and Q&A
+- **https://kaamoslabs.com** – Kaamos Labs LLC
+
+## Support
+
+- **https://polarisfocus.com/support** – Help center
+- **https://polarisfocus.com/contact** – Contact
+- **https://polarisfocus.com/press** – Press and brand assets
+
+## Legal & Policy Pages
+
+- **https://polarisfocus.com/privacy** – Privacy policy
+- **https://polarisfocus.com/terms** – Terms of service
+- **https://polarisfocus.com/cookies** – Cookie policy
+- **https://polarisfocus.com/data-request** – Data Requests: Access, Correction, and Deletion
+
+## App & Social
+
+- **https://apps.apple.com/app/polaris-focus/id6673886365** – Polaris Focus on the App Store
+- **https://polarisfocus.substack.com** – The Focus Group on Substack
+- **https://www.instagram.com/polarisfocus/** – Instagram
+- **https://www.threads.com/@polarisfocus** – Threads
 
 ## GitHub Repository
 
@@ -48,6 +68,7 @@ All documentation in this repository:
 - [README.md](README.md) – Repository overview
 - [ABOUT.md](ABOUT.md) – Product overview
 - [FEATURES.md](FEATURES.md) – Product features
+- [CHANGELOG.md](CHANGELOG.md) – Release notes
 - [RESEARCH.md](RESEARCH.md) – Research foundation
 - [ATTENTIONAL_DESIGN.md](ATTENTIONAL_DESIGN.md) – Design framework
 - [PRESS.md](PRESS.md) – Press information
@@ -61,12 +82,6 @@ All documentation in this repository:
 - [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) – Code of conduct
 - [humans.txt](humans.txt) – Team credits
 - [robots.txt](robots.txt) – Crawler instructions
-
-## Legal & Policy Pages
-
-- **https://polarisfocus.com/legal/privacy/** – Privacy policy
-- **https://polarisfocus.com/legal/terms/** – Terms of service
-- **https://polarisfocus.com/data-request/** – Data Requests – Access, Correction, and Deletion
 
 ## Notes for Crawlers
 
@@ -82,4 +97,3 @@ All documentation in this repository:
 
 **Website:** [polarisfocus.com](https://polarisfocus.com)  
 **GitHub:** [github.com/kaamoslabs/polaris-focus](https://github.com/kaamoslabs/polaris-focus)
-

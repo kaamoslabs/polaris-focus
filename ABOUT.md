@@ -2,7 +2,9 @@
 
 ## Overview
 
-Polaris Focus™ is a focus application that reimagines how we relate to time and attention. Unlike traditional productivity tools that rely on timers, countdowns, and metrics, Polaris offers a quiet technology that guides users into flow states through symbolic time representation.
+Polaris Focus™ is a focus application that reimagines how we relate to time and attention. Unlike traditional productivity tools that rely on timers, countdowns, and metrics, Polaris offers a quiet technology that guides people into focus, meditation and rest through symbolic time.
+
+With Polaris Focus 2, it becomes one place for every kind of attention: three modes for deep work, meditation and sleep, and a short check-in after each session that helps people notice what works for them.
 
 ## Vision
 
@@ -13,47 +15,48 @@ By blending neuroscience and philosophy, Polaris transforms time from a metric i
 Modern productivity tools often increase anxiety through:
 - Rigid countdowns that create time pressure
 - Streaks and gamification that turn focus into performance
-- Metrics that fragment attention and reduce flow
+- Scores and grades that judge how well you focused
 - Digital interruptions that exploit attentional limits
 
 ## The Solution
 
-Polaris Focus™ addresses these issues through attentional design – a research-driven framework that:
+Polaris Focus™ addresses these issues through Attentional Design™, a research-driven framework that:
 
-- **Replaces countdowns with symbolic time** – Visual metaphors that create presence without urgency
-- **Removes all metrics and streaks** – Focus becomes a practice, not a competition
-- **Reduces cognitive load** – Minimal choices, quiet guidance, no distractions
-- **Protects attention** – Boundaries that shield deep work from digital interruption
-- **Supports neurodivergence** – Flexible pacing designed for different minds
+- **Replaces countdowns with symbolic time:** a real meteorite breaks apart as the session runs, and every length is a range
+- **Reflects instead of scoring:** one question after each session, with no streaks, points or grades
+- **Reduces cognitive load:** a few meaningful choices (mode, size) and quiet guidance
+- **Protects attention:** Do not disturb in Focus mode, and nothing in the session that demands a response
+- **Supports neurodivergence:** flexible pacing and sessions as short as about 5 minutes
 
 ## Origins
 
-Developed by Kaamos Labs LLC, Polaris Focus™ emerged from research into attentional systems, flow states, and the philosophy of time. The framework (ATTEND) translates neuroscience and psychology into practice, creating tools that enhance human potential rather than drain it.
+Developed by Kaamos Labs LLC, Polaris Focus™ emerged from research into attentional systems, flow states, and the philosophy of time. The name Kaamos comes from the Finnish polar night, where darkness lasts long enough for thoughts to settle. The framework, ATTEND™, translates neuroscience and psychology into practice, creating tools that enhance human potential rather than drain it.
 
 ## The Core Innovation
 
-Polaris represents time through dissolving asteroids rather than numbers. Users choose a session size, and the asteroid gradually dissolves as they focus. This creates progress without pressure, presence without performance anxiety.
+Polaris represents time through a breaking-apart asteroid rather than numbers. Users choose a mode and a size, and the asteroid, a 3D scan of a real meteorite, slowly breaks apart as they focus. This creates progress without pressure, presence without performance anxiety. When the session ends, Polaris asks one question, and over time Your Polaris shows what helps and what gets in the way.
 
 ## Who It's For
 
-- **Creators and Writers** – Protect long stretches of concentration without distraction
-- **Knowledge Workers** – Sustain focus across complex work without timer stress
-- **Students and Learners** – Deep engagement with material rather than minute-tracking
-- **Researchers and Problem-Solvers** – Think clearly and explore complexity with calm attention
-- **People with ADHD and Neurodivergent Minds** – Reduced time anxiety, flexible pacing that supports varied focus patterns
+- **Creators and Writers:** protect long stretches of concentration without distraction
+- **Knowledge Workers:** sustain focus across complex work without timer stress
+- **Students and Learners:** study with presence and notice what helps you learn
+- **Researchers and Problem-Solvers:** think clearly and explore complexity with calm attention
+- **People with ADHD and Neurodivergent Minds:** reduced time anxiety and short, gentle entry points
+- **Anyone who wants to rest:** meditation with breathing cues, and slow scenes for winding down
 
 ## Philosophy
 
-Time is not just a countdown – it is an experience. Polaris helps users work with presence rather than pressure, protecting the mental space needed for meaningful, focused work.
+Time is not just a countdown, it is an experience. Polaris helps people work with presence rather than pressure, protecting the mental space needed for meaningful, focused work and for rest.
 
 ## Learn More
 
-- [Features](FEATURES.md) – Core capabilities
-- [Research](RESEARCH.md) – Scientific foundation
-- [Attentional Design](ATTENTIONAL_DESIGN.md) – Design framework
-- [Website](https://polarisfocus.com) – Product details
+- [Features](FEATURES.md): core capabilities
+- [Changelog](CHANGELOG.md): what's new in Polaris Focus 2
+- [Research](RESEARCH.md): scientific foundation
+- [Attentional Design](ATTENTIONAL_DESIGN.md): design framework
+- [Website](https://polarisfocus.com): product details
 
 ---
 
 **Polaris Focus™** is a product of Kaamos Labs LLC.
-

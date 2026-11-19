@@ -2,7 +2,7 @@
 
 ## Supported Versions
 
-Security updates are provided for the current release of Polaris Focus™. Please ensure you are using the latest version available through official channels.
+Security updates are provided for the current release of Polaris Focus™ (Polaris Focus 2). Please ensure you are using the latest version available through official channels.
 
 ## Reporting a Vulnerability
 
