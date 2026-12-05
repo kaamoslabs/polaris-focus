@@ -2,7 +2,7 @@
 
 ## Scientific Basis
 
-Polaris Focus™ is grounded in research on attention, cognition, and human performance. Our framework, Attentional Design™ (ATTEND™), draws from neuroscience, psychology, and philosophy to create tools that enhance focus and reduce urgency.
+Polaris: focus, breathe, relax is grounded in research on attention, cognition, and human performance. Our framework, Attentional Design™ (ATTEND™), draws from neuroscience, psychology, and philosophy to create tools that respect attention and reduce urgency.
 
 ## Key Findings
 
@@ -114,7 +114,7 @@ American Psychological Association (2024, May 12). Speaking of Psychology Podcas
 
 Science shows attention works like a limited mental fuel: every ping, switch, or extra decision burns through it, leaving less for deep thinking. The whitepaper explores how neuroscience, psychology, and philosophy inform focus tools built around this reality.
 
-Read it, or listen to the 27-minute audio version, at [polarisfocus.com/whitepaper](https://polarisfocus.com/whitepaper).
+Read it, or listen to the 27-minute audio version, at [polarisfocus.com/science](https://polarisfocus.com/science#whitepaper).
 
 ## Research Framework
 
@@ -129,4 +129,4 @@ Learn more: [Attentional Design](ATTENTIONAL_DESIGN.md) | [Features](FEATURES.md
 
 ---
 
-**Polaris Focus™** is a product of Kaamos Labs LLC.
+**Polaris: focus, breathe, relax** is a product of Kaamos Labs LLC.

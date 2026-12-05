@@ -1,5 +1,5 @@
 # robots.txt for https://github.com/kaamoslabs/polaris-focus
-# Last updated: 2026-11-19
+# Last updated: 2026-12-05
 
 # Allow all web crawlers to index this repository
 # This repository contains public documentation and trademark information
@@ -7,11 +7,11 @@
 User-agent: *
 Allow: /
 
-# Disallow crawling of any hypothetical future subdirectories containing sensitive data
-# (Currently no subdirectories exist, but this provides future protection)
+# The only subdirectory, assets/, holds App Store screenshots.
+# No sensitive data is stored in this repository.
 
 # Note: This repository does not contain source code or proprietary materials
-# All content is documentation and legal notices only
+# Content is documentation, legal notices and App Store screenshots
 
 # Crawl-delay (optional - currently not set)
 # If needed in the future, add: Crawl-delay: 1

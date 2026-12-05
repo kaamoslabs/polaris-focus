@@ -1,8 +1,8 @@
-# Polaris Focus™ Sitemap
+# Polaris: focus, breathe, relax Sitemap
 
-This document lists all public URLs for Polaris Focus™ to ensure consistent indexing by search engines and crawlers.
+This document lists all public URLs for Polaris: focus, breathe, relax to ensure consistent indexing by search engines and crawlers.
 
-**Last updated:** November 19, 2026
+**Last updated:** December 5, 2026
 
 ## Primary Website
 
@@ -16,7 +16,6 @@ This document lists all public URLs for Polaris Focus™ to ensure consistent in
 - **https://polarisfocus.com/features#reflect** – Check-ins
 - **https://polarisfocus.com/features#journal** – Journal
 - **https://polarisfocus.com/features#your-polaris** – Your Polaris and Your Focus Journey
-- **https://polarisfocus.com/focus-group** – The Focus Group newsletter
 
 ## Science & Research
 
@@ -25,7 +24,6 @@ This document lists all public URLs for Polaris Focus™ to ensure consistent in
 - **https://polarisfocus.com/science#attentionaldesign** – ATTEND™ principles
 - **https://polarisfocus.com/science#whitepaper** – Whitepaper summary
 - **https://polarisfocus.com/science#references** – Literature map and citations
-- **https://polarisfocus.com/whitepaper** – Full whitepaper and audio version
 
 ## Vision & Company
 
@@ -45,12 +43,11 @@ This document lists all public URLs for Polaris Focus™ to ensure consistent in
 
 - **https://polarisfocus.com/privacy** – Privacy policy
 - **https://polarisfocus.com/terms** – Terms of service
-- **https://polarisfocus.com/cookies** – Cookie policy
 - **https://polarisfocus.com/data-request** – Data Requests: Access, Correction, and Deletion
 
 ## App & Social
 
-- **https://apps.apple.com/app/polaris-focus/id6673886365** – Polaris Focus on the App Store
+- **https://apps.apple.com/app/polaris-focus/id6673886365** – Polaris: focus, breathe, relax on the App Store
 - **https://polarisfocus.substack.com** – The Focus Group on Substack
 - **https://www.instagram.com/polarisfocus/** – Instagram
 - **https://www.threads.com/@polarisfocus** – Threads
@@ -59,7 +56,7 @@ This document lists all public URLs for Polaris Focus™ to ensure consistent in
 
 - **https://github.com/kaamoslabs/polaris-focus** – Public repository (this repository)
 
-This repository exists for trademark protection and brand presence. It contains documentation, legal notices, and links to the Polaris Focus™ product.
+This repository exists for trademark protection and brand presence. It contains documentation, legal notices, and links to the Polaris: focus, breathe, relax product.
 
 ## Documentation Files
 
@@ -80,20 +77,21 @@ All documentation in this repository:
 - [SECURITY.md](SECURITY.md) – Security policy
 - [PRIVACY.md](PRIVACY.md) – Privacy policy
 - [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) – Code of conduct
+- [assets/screenshots/](assets/screenshots/) – App Store screenshots for Polaris: focus, breathe, relax (iPhone)
 - [humans.txt](humans.txt) – Team credits
 - [robots.txt](robots.txt) – Crawler instructions
 
 ## Notes for Crawlers
 
 - This repository does not contain source code
-- All content is documentation and legal notices
+- Content is documentation, legal notices and App Store screenshots
 - Product information links to polarisfocus.com
 - Files are designed for search engine indexing
 - Content supports trademark protection and brand presence
 
 ---
 
-**Polaris Focus™** is a product of Kaamos Labs LLC.
+**Polaris: focus, breathe, relax** is a product of Kaamos Labs LLC.
 
 **Website:** [polarisfocus.com](https://polarisfocus.com)  
 **GitHub:** [github.com/kaamoslabs/polaris-focus](https://github.com/kaamoslabs/polaris-focus)

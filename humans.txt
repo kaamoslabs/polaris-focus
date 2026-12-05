@@ -1,5 +1,5 @@
 # humanstxt.org/
-# The humans behind Polaris Focus™
+# The humans behind Polaris: focus, breathe, relax
 
 # TEAM
 
@@ -8,17 +8,17 @@
 
 # SITE
 
-    Last update: 2026/11/19
+    Last update: 2026/12/05
     Standards: HTML5, CSS3, Accessibility
     Components: Modern Web Technologies
     Software: Kaamos Labs Development Tools
 
 # CREDITS
 
-    Product: Polaris Focus™
-    Brand: Polaris Focus™
-    Trademark Owner: Kaamos Labs
-    Copyright: 2026 Kaamos Labs, All Rights Reserved
+    Product: Polaris: focus, breathe, relax
+    Brand: Polaris: focus, breathe, relax
+    Trademark Owner: Kaamos Labs LLC
+    Copyright: 2026 Kaamos Labs LLC, All Rights Reserved
 
 # THANKS
 

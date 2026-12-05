@@ -1,10 +1,10 @@
-# About Polaris Focus™
+# About Polaris: focus, breathe, relax
 
 ## Overview
 
-Polaris Focus™ is a focus application that reimagines how we relate to time and attention. Unlike traditional productivity tools that rely on timers, countdowns, and metrics, Polaris offers a quiet technology that guides people into focus, meditation and rest through symbolic time.
+Polaris: focus, breathe, relax is one app for work, meditation and sleep that reimagines how we relate to time and attention. Unlike traditional productivity tools that rely on timers, countdowns, and metrics, Polaris offers a quiet technology that guides people into focus, meditation and rest through symbolic time.
 
-With Polaris Focus 2, it becomes one place for every kind of attention: three modes for deep work, meditation and sleep, and a short check-in after each session that helps people notice what works for them.
+It brings three modes with soft visuals and gentle ambient sounds, and a short check-in after each session that helps people notice what works best for them. Attention works two ways, and Polaris is built for both: Focus and Meditation for the attention you direct, Relaxation for the attention you let wander and refill.
 
 ## Vision
 
@@ -20,7 +20,7 @@ Modern productivity tools often increase anxiety through:
 
 ## The Solution
 
-Polaris Focus™ addresses these issues through Attentional Design™, a research-driven framework that:
+Polaris: focus, breathe, relax addresses these issues through Attentional Design™, a research-driven framework that:
 
 - **Replaces countdowns with symbolic time:** a real meteorite breaks apart as the session runs, and every length is a range
 - **Reflects instead of scoring:** one question after each session, with no streaks, points or grades
@@ -30,7 +30,7 @@ Polaris Focus™ addresses these issues through Attentional Design™, a researc
 
 ## Origins
 
-Developed by Kaamos Labs LLC, Polaris Focus™ emerged from research into attentional systems, flow states, and the philosophy of time. The name Kaamos comes from the Finnish polar night, where darkness lasts long enough for thoughts to settle. The framework, ATTEND™, translates neuroscience and psychology into practice, creating tools that enhance human potential rather than drain it.
+Developed by Kaamos Labs LLC, Polaris: focus, breathe, relax emerged from research into attentional systems, flow states, and the philosophy of time. The name Kaamos comes from the Finnish polar night, where darkness lasts long enough for thoughts to settle. The framework, ATTEND™, translates neuroscience and psychology into practice, creating tools that enhance human potential rather than drain it.
 
 ## The Core Innovation
 
@@ -42,8 +42,8 @@ Polaris represents time through a breaking-apart asteroid rather than numbers. U
 - **Knowledge Workers:** sustain focus across complex work without timer stress
 - **Students and Learners:** study with presence and notice what helps you learn
 - **Researchers and Problem-Solvers:** think clearly and explore complexity with calm attention
-- **People with ADHD and Neurodivergent Minds:** reduced time anxiety and short, gentle entry points
-- **Anyone who wants to rest:** meditation with breathing cues, and slow scenes for winding down
+- **ADHD and Neurodivergent Minds:** short, gentle entry points and no countdown to watch
+- **Anyone who wants to rest:** meditation with breathing cues, a way to reclaim your calm after stress, and a place to unwind at the end of the day and drift off to sleep
 
 ## Philosophy
 
@@ -52,11 +52,11 @@ Time is not just a countdown, it is an experience. Polaris helps people work wit
 ## Learn More
 
 - [Features](FEATURES.md): core capabilities
-- [Changelog](CHANGELOG.md): what's new in Polaris Focus 2
+- [Changelog](CHANGELOG.md): what's new in Polaris: focus, breathe, relax
 - [Research](RESEARCH.md): scientific foundation
 - [Attentional Design](ATTENTIONAL_DESIGN.md): design framework
 - [Website](https://polarisfocus.com): product details
 
 ---
 
-**Polaris Focus™** is a product of Kaamos Labs LLC.
+**Polaris: focus, breathe, relax** is a product of Kaamos Labs LLC.

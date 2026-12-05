@@ -126,16 +126,16 @@ Practice: Subtle visual cues that support rather than interrupt
 Research: Digital interruptions scatter focus and increase fatigue  
 Practice: Boundaries that shield deep work from distraction
 
-## Implementation in Polaris Focus™ 2
+## Implementation in Polaris: focus, breathe, relax
 
-Polaris Focus™ is the first application built on Attentional Design™ principles:
+Polaris: focus, breathe, relax is the first application built on Attentional Design™ principles:
 
 - **A breaking-apart asteroid**, a 3D scan of a real meteorite, represents time symbolically without countdowns
 - **Sizes are ranges** (XS about 5 minutes to XL about 60, or your own), each running a minute or two either way
 - **The session menu** shows roughly when a session ends as a range, never a countdown
 - **Three modes** each keep one setting that matters: Do not disturb, breathing cues, or a sleep timer
 - **One check-in question** after each session helps people notice what helps, without grading their focus
-- **Your Focus Journey** recognises participation, never performance: no streaks, no points, nothing locked
+- **Your Focus Journey** recognizes participation, never performance: no streaks, no points, nothing locked
 - **Gentle completion** signals respect flow state
 
 ## Vision
@@ -147,7 +147,7 @@ Attentional Design™ provides a framework for creating technology that serves h
 - [Research](RESEARCH.md): scientific foundation
 - [Features](FEATURES.md): implementation in Polaris
 - [Science](https://polarisfocus.com/science): key findings, principles and references
-- [Whitepaper](https://polarisfocus.com/whitepaper): *Attentional Design: A quiet rebellion against urgency*
+- [Whitepaper](https://polarisfocus.com/science#whitepaper): *Attentional Design: A quiet rebellion against urgency*
 
 ---
 

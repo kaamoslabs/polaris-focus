@@ -1,8 +1,8 @@
 # Privacy Policy
 
-## Privacy Policy for Polaris Focus™
+## Privacy Policy for Polaris: focus, breathe, relax
 
-Your privacy is important to us. The privacy practices for Polaris Focus™ are described in our official Privacy Policy.
+Your privacy is important to us. The privacy practices for Polaris: focus, breathe, relax are described in our official Privacy Policy.
 
 ## Official Privacy Policy
 
@@ -12,14 +12,13 @@ For complete information about how we collect, use, and protect your personal in
 
 Related pages:
 - [Terms of Service](https://polarisfocus.com/terms)
-- [Cookie Policy](https://polarisfocus.com/cookies)
 - [Data Requests: Access, Correction, and Deletion](https://polarisfocus.com/data-request)
 
 ## Key Points
 
 This repository is maintained for trademark protection purposes only and does not collect any personal information.
 
-In the Polaris Focus™ 2 app, in short (the Privacy Policy is the authoritative source):
+In the Polaris: focus, breathe, relax app, in short (the Privacy Policy is the authoritative source):
 - Polaris collects only the data it needs
 - An account is used to manage your subscription and keep your check-ins, journal entries, achievements and session history in Your Polaris
 - Check-in answers (mode, size, and what helped or got in the way) are shared with Kaamos Labs to improve Polaris; check-in notes are shared only if you turn on Share check-in notes

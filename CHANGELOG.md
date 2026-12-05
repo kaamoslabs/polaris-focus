@@ -1,41 +1,47 @@
 # Changelog
 
-Product-level release notes for Polaris Focus™. This repository contains no source code; entries describe what changed in the app.
+Product-level release notes for Polaris: focus, breathe, relax. This repository contains no source code; entries describe what changed in the app.
 
-## Polaris Focus 2 (unreleased)
+## Polaris: focus, breathe, relax
 
-Polaris Focus 2 answers what v1 users told us: they couldn't tell whether Polaris was helping, didn't know what happened after a session, had no reason to come back, couldn't see their own history, and found even the shortest session too long.
+Polaris: focus, breathe, relax answers what users of the first release told us: they couldn't tell whether Polaris was helping, didn't know what happened after a session, had no reason to come back, couldn't see their own history, and found even the shortest session too long.
 
 ### New
 
-- **Three modes:** Focus and deep work, Meditation and breathing, Relaxation and sleep. Each has its own sky, scene and ambient sounds.
+- **Three modes:** Focus and deep work, Meditation and breathing, Relaxation and sleep. Each has its own scene and ambient sounds.
 - **A setting per mode:** Do not disturb (Focus), breathing cues (Meditation) and a sleep timer (Relaxation).
 - **Ω, your session:** set your own length anywhere from 1 to 120 minutes.
 - **Real asteroids:** six 3D scans of meteorites from NASA's Antarctic collection, all available from day one.
-- **Session menu:** tap anywhere during a session to see roughly when it ends (a range, never a countdown), change the sound, or stop early.
-- **Check-ins:** one question after every session, asked in the words of the mode, with an optional follow-up about what helped or got in the way.
+- **Session menu:** tap anywhere during a session for an overlay with the size and roughly when it ends (a range, never a countdown), the mode's tracks on two orbits, and three buttons: the mode's setting, Ambient sound and Stop session.
+- **Check-ins:** one question after every session, asked in the words of the mode, with an optional note on what helped or what pulled you away.
 - **Your Polaris:** sessions over the last 14 days or all time, how they felt, what helps, and the recall trend.
-- **Journal:** one prompt at a time, an entries timeline, and saved quotes from The Focus Group.
-- **Recall:** an optional 20-second memory game once a day, after your first session.
+- **Your check-ins:** what helped and what got in the way, added up, with an occasional idea to try.
+- **Journal:** three short prompts a day, one at a time, an entries timeline, and saved quotes from The Focus Group.
+- **Recall:** once a day, a 20-second recall game follows your session, and the results are saved.
 - **Your Focus Journey:** trophies in three families (Rhythm, Exploration, Focus) that mark what you did, never how well you did it.
-- **Reminders:** several a day if you like, each with its own time, mode and days, plus a journal nudge.
-- **Ambient sound:** three tracks per mode; each mode remembers its own.
+- **Reminders:** up to five a day, each with its own time, mode and days, plus a journal nudge.
+- **Launch Guide:** one tip a day over the first week for people new to focus sessions.
+- **Ambient sound:** thirteen tracks (five Focus, five Meditation, three Relaxation and sleep); each mode remembers its own, and the session clouds move with the playing track.
+- **Haptic feedback:** a small set of haptics that answer touch and mark the start and end of a session, with one switch to turn them off.
+- **App icons:** the glass Polaris star in four colors.
+- **Accessibility settings:** shapes and numbers in recall games, a longer look, Reduce motion and Increase contrast.
 
 ### Changed
 
 - **Size ladder moved down:** XS is now about 5 minutes and XL about 60 (S 15, M 25, L 45). Every length runs a minute or two either way.
-- **Session ending:** a soft glow in your mode's colors, then the check-in. With the sleep timer on, the sound fades and the screen goes dark; the check-in waits for next time.
-- **Stopping early:** the session menu replaces stopping from the session label. Stopping early still counts.
+- **Session ending:** a soft glow, then the check-in. With the sleep timer on, the sound fades and the screen goes dark; the check-in waits for next time.
+- **Stopping early:** Stop session in the session menu, with a second tap to confirm, replaces stopping from the session label. Stopping early still counts.
+- **Sleep mode:** folded into Relaxation and sleep instead of being a mode of its own.
 
 ### Removed
 
-- The v1 size names "Mega" and "Omega". Ω now means your own session.
-- The v1 "Continue / Done" end screen, replaced by the check-in.
+- The original size names "Mega" and "Omega". Ω now means your own session.
+- The original "Continue / Done" end screen, replaced by the check-in.
 
-## Polaris Focus 1
+## First release
 
 The first release: symbolic sessions from XS upward, the dissolving-asteroid Visual Chronoscape, no countdowns, no metrics and no streaks.
 
 ---
 
-**Polaris Focus™** is a product of Kaamos Labs LLC.
+**Polaris: focus, breathe, relax** is a product of Kaamos Labs LLC.

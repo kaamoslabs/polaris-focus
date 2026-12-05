@@ -1,28 +1,37 @@
 # Features
 
-A companion for your focus, not a timer. Polaris Focus™ 2 brings modes for deep work, meditation and sleep, scenes instead of countdowns, and a short check-in that helps you see what works for you.
+One app for work, meditation and sleep. Polaris offers a calm space where soft visuals and gentle ambient sounds support your mind's natural rhythms. No metrics or scores, just your reflections.
 
 ## Modes
 
 ### Three Modes, One Sky
 
-Each mode colors the sky its own way and keeps one setting that matters for it. Switch any time; your asteroid stays with you.
+Each mode keeps one setting that matters for it. Switch any time; your asteroid stays with you.
 
-**Focus and deep work** (*Rise*)  
+**Focus and deep work**  
+For work, study, and creative projects. A low-stimulation space that helps you stay with one thing until it's done, or until you're ready to pause and note where to pick up next time.  
 Your asteroid climbs through drifting clouds while the stars stream past. It breaks apart as you go, so a glance tells you you're most of the way there, without a number.  
 **Do not disturb:** notifications stay quiet while the session runs, and come back when it ends.
 
-**Meditation and breathing** (*Follow*)  
-The sky opens out from the centre and you drift slowly through moon-white clouds behind your asteroid. No timer to watch.  
+**Meditation and breathing**  
+For meditation, breathwork, and reflection. There's no expectation to force your mind to go blank. Instead, Polaris gives you a steady anchor to come back to. Each time your mind wanders, notice it and return gently.  
 **Breathing cues:** a soft ring grows and shrinks above the scene: breathe in, breathe out. With Reduce Motion on, only the words change.
 
-**Relaxation and sleep** (*Clouds*)  
-Soft clouds change shape slowly and the whole scene dims as you go. Made to be looked at less and less.  
-**Sleep timer:** when the session ends, or after 15 or 30 minutes, the sound fades and the screen goes dark. Your check-in waits for the next time you open the app.
+**Relaxation and sleep**  
+For the in-between moments: from one task to the next, from a tense meeting back to calm work, from work to personal time, and from the day into sleep. A soft visual gives your mind somewhere to rest. Close the loop on what just happened, or set a sleep timer and let the day drift out of view.  
+**Sleep timer:** when the session ends, the sound fades and the screen goes dark, then off. Your check-in waits for the next time you open the app.
+
+Each mode's setting is on by default and can be turned on or off from the session menu or Settings.
 
 ### Ambient Sound
 
-Three tracks for every mode. Every mode opens with a sound from deep space, with two more beside it. Each mode remembers its own track, and sound can be changed or turned off from the session menu or Settings.
+Thirteen ambient tracks, each with a space name: five for Focus, five for Meditation and three for Relaxation and sleep. Each mode opens with its own default track and remembers the last one you picked. Sound fades in when a session starts and fades out when it ends, so it never starts or cuts off abruptly. One Relaxation track is made from NASA Parker Solar Probe data.
+
+**Focus:** Star field (default), Constellation, Low orbit, Signal, Dark matter  
+**Meditation:** Moon tide (default), Aurora, Star clock, Ground control, Home planet  
+**Relaxation and sleep:** Eclipse (default), Gravity well, Solar wind
+
+With sound on, the session clouds move gently with the track that is playing.
 
 ## Sessions
 
@@ -30,14 +39,16 @@ Three tracks for every mode. Every mode opens with a sound from deep space, with
 
 Every session ends within a minute or two of its size. The app shows a range, never a countdown, so a wandering mind can come back without checking the clock.
 
-| Size | Length |
-|---|---|
-| XS | about 5 min |
-| S | about 15 min |
-| M | about 25 min |
-| L | about 45 min |
-| XL | about 60 min |
-| Ω | your session, 1–120 min |
+| Size | Length | Shown as |
+|---|---|---|
+| XS | about 5 min | 4–6 min |
+| S | about 15 min | 13–17 min |
+| M | about 25 min | 23–27 min |
+| L | about 45 min | 43–47 min |
+| XL | about 60 min | 58–62 min |
+| Ω | your session, 1–120 min | e.g. 33–37 min |
+
+Every session opens on XS, the gentle way to start.
 
 ### Real Asteroids
 
@@ -45,7 +56,13 @@ Six meteorites from NASA's Antarctic collection. Each one is a 3D scan of a real
 
 ### The Session Menu
 
-Tap anywhere during a session to see roughly when it ends (shown as a range, never a countdown), change the sound, or stop early. Stopping early still counts: it goes straight to your check-in.
+Tap anywhere during a session to bring up the menu over the scene. It shows the size and roughly when the session ends, as a range such as "Ends around 9:58–10:02 AM", never a countdown. Three buttons sit along the bottom: your mode's setting, Ambient sound, and Stop session. Your mode's tracks circle on two orbits; tap one to switch.
+
+Stop session takes a second tap, so a session never ends by accident. Stopping early still counts: it goes straight to your check-in.
+
+### Your Session on the Lock Screen
+
+A gentle session anchor on your Lock Screen. Lock your phone or leave Polaris without losing your session.
 
 ## Reflect
 
@@ -57,15 +74,16 @@ Polaris never tells you how well you focused. It asks, in the words of the mode,
 - **Meditation:** Were you able to settle into the practice?
 - **Relaxation:** Did you feel more relaxed afterward?
 
-Then, if you like: what helped, or what got in the way? Select any that apply. That's all.
+Then, if you like, add a note on what helped or what pulled you away. That's all.
 
 ## Journal
 
 ### One Prompt at a Time
 
-A reason to open Polaris on a quiet day. Each entry starts with one question, such as *What deserves your attention today?* No count of days, no message about a missed one.
+A reason to open Polaris on a quiet day. Three short prompts to set up the day, one card at a time: *What deserves your attention today?* · *What might pull you away?* · *Where could you pause and pick up easily?* No count of days, no message about a missed one.
 
 - **Today's journal:** answer one prompt, skip the next. Come back and edit it the same day.
+- **From The Focus Group:** a quote from the latest issue, with a link to read it. New issues show up in the app too.
 - **All entries:** a simple timeline by week, next to the sessions you ran that day.
 - **Saved quotes:** keep the lines from The Focus Group that stay with you, and search every past issue.
 
@@ -78,20 +96,32 @@ Journal entries stay in your account and are never shared with the Polaris team.
 Sessions over the last 14 days or all time, how they felt, what helps, how your recall changes, and Your Focus Journey.
 
 **Recall, once a day**  
-A 20-second memory game after your first session: patterns, colors or stars. Skip it any day, or turn it off.
+Once a day, a 20-second recall game follows your session, and the results are saved.
+
+**Your check-ins**  
+What helped and what got in the way, added up over time, with an occasional idea to try, always phrased as a question.
 
 **Reminders**  
-Several a day if you like, each with its own time, mode and days. And a gentle journal nudge: "A moment to reflect?"
+Up to five a day, each with its own time, mode and days, and never a "you missed" message. Plus a gentle journal nudge: "A moment to reflect?"
+
+**Launch Guide**  
+For people new to focus sessions: one tip a day over the first week, from "Start small" to matching the size to the task.
 
 ### Your Focus Journey
 
-Participation, not performance. Trophies recognise what you did, never how well you did it. No streak counters, no points, nothing locked behind them. Every mode, asteroid and feature is there from day one.
+Participation, not performance. Trophies recognize what you did, never how well you did it. No streak counters, no points, nothing locked behind them. Every mode, asteroid and feature is there from day one.
 
-| Family | Shape | Recognises |
+| Family | Shape | Recognizes |
 |---|---|---|
 | Rhythm | Circle | Returning, pausing, journaling and making space for yourself |
 | Exploration | Triangle | Trying new modes and discovering features |
 | Focus | Diamond | Completed sessions and learning about your concentration |
+
+### Make It Yours
+
+- **App icon:** the glass Polaris star in four colors: Polaris, Gold, Silver and Indigo.
+- **Haptic feedback:** gentle haptics that answer your touch and mark the start and end of a session, never a nudge or a pulse that keeps time. One switch turns them off.
+- **Accessibility:** recall games never rely on color alone (shapes and numbers are on by default), a longer look option, Reduce motion, Increase contrast, and Dynamic Type.
 
 ## Use Cases
 
@@ -124,7 +154,7 @@ Study with presence rather than timer-driven stress, and notice what helps you l
 Think clearly and explore complexity with calm attention. Make space for breakthroughs.
 
 **ADHD and Neurodivergent Minds**  
-Many people with ADHD and other attentional differences tell us that a visual anchor without a countdown makes starting feel less overwhelming. Polaris is not a medical tool; it supports diverse focus styles.
+Short sessions and a visual anchor in place of a countdown, for anyone who finds timers stressful. Polaris is not a medical tool; it supports diverse focus styles.
 
 ## Design Philosophy
 
@@ -142,7 +172,7 @@ The more attention people give to time passing, the less is left for the task. A
 XS (about 5 minutes), S (15), M (25), L (45) and XL (60). Or set your own session (Ω) anywhere from 1 to 120 minutes.
 
 **Can I stop a session early?**  
-Yes. Tap anywhere during a session to open the session menu and stop. Stopping early still counts and goes straight to your check-in.
+Yes. Tap anywhere during a session to open the session menu, then tap Stop session twice. Stopping early still counts and goes straight to your check-in.
 
 **Does Polaris block apps?**  
 No. In Focus mode, Do not disturb keeps notifications quiet while a session runs and brings them back when it ends. Beyond that, you remain in charge of your environment.
@@ -151,7 +181,10 @@ No. In Focus mode, Do not disturb keeps notifications quiet while a session runs
 Check-in answers are saved to Your Polaris so you can see what helps you over time. Journal entries stay in your account and are never shared with the team. See the [Privacy Policy](https://polarisfocus.com/privacy).
 
 **Is Polaris free?**  
-Polaris starts with a free 3-day trial, then a single-tier subscription with no hidden upsells, managed through the App Store.
+Polaris starts with a free 3-day trial, then a single-tier subscription with no hidden upsells, managed through the App Store. Polaris does not serve ads or sell personal data.
+
+**Is Polaris right for me?**  
+If you prefer strict schedules, visible countdowns, productivity scores, or gamified habits, Polaris may not be the right tool for you.
 
 **Need help getting started?**  
 Visit the [Help Center](https://polarisfocus.com/support) or [contact us](https://polarisfocus.com/contact).
