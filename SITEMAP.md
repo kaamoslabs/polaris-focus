@@ -2,7 +2,7 @@
 
 This document lists all public URLs for Polaris: focus, breathe, relax to ensure consistent indexing by search engines and crawlers.
 
-**Last updated:** December 5, 2026
+**Last updated:** December 8, 2026
 
 ## Primary Website
 
@@ -11,11 +11,11 @@ This document lists all public URLs for Polaris: focus, breathe, relax to ensure
 ## Product Pages
 
 - **https://polarisfocus.com/features** – Product features
-- **https://polarisfocus.com/features#modes** – Focus, Meditation, and Relaxation and sleep
-- **https://polarisfocus.com/features#sessions** – Sizes, real asteroids, and the session menu
-- **https://polarisfocus.com/features#reflect** – Check-ins
-- **https://polarisfocus.com/features#journal** – Journal
-- **https://polarisfocus.com/features#your-polaris** – Your Polaris and Your Focus Journey
+- **https://polarisfocus.com/features#modes** – Focus, Meditation and Relaxation
+- **https://polarisfocus.com/features#reflect** – Check-ins, Journal and Your Focus Journey
+- **https://polarisfocus.com/features#inside** – Sizes, asteroids, sound, Lock Screen and recall
+- **https://polarisfocus.com/features#questions** – Questions, answered
+- **https://polarisfocus.com/focusgroup** – The Focus Group newsletter
 
 ## Science & Research
 
@@ -24,25 +24,28 @@ This document lists all public URLs for Polaris: focus, breathe, relax to ensure
 - **https://polarisfocus.com/science#attentionaldesign** – ATTEND™ principles
 - **https://polarisfocus.com/science#whitepaper** – Whitepaper summary
 - **https://polarisfocus.com/science#references** – Literature map and citations
+- **https://polarisfocus.com/whitepaper** – Full whitepaper and narrated edition
 
 ## Vision & Company
 
 - **https://polarisfocus.com/vision** – Vision
 - **https://polarisfocus.com/vision#manifesto** – Manifesto
 - **https://polarisfocus.com/vision#mission** – Our mission
-- **https://polarisfocus.com/vision#founders** – Founders and Q&A
+- **https://polarisfocus.com/vision#founders** – Founders
 - **https://kaamoslabs.com** – Kaamos Labs LLC
 
 ## Support
 
 - **https://polarisfocus.com/support** – Help center
 - **https://polarisfocus.com/contact** – Contact
+- **https://polarisfocus.com/feature-request** – Feature requests
 - **https://polarisfocus.com/press** – Press and brand assets
 
 ## Legal & Policy Pages
 
 - **https://polarisfocus.com/privacy** – Privacy policy
 - **https://polarisfocus.com/terms** – Terms of service
+- **https://polarisfocus.com/cookies** – Cookie policy
 - **https://polarisfocus.com/data-request** – Data Requests: Access, Correction, and Deletion
 
 ## App & Social

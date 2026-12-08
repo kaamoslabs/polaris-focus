@@ -18,12 +18,11 @@ Kaamos Labs LLC is the company behind Polaris: focus, breathe, relax. We develop
 
 **Product Name:** Polaris: focus, breathe, relax  
 **Developer:** Kaamos Labs LLC  
-**Platforms:** iPhone  
+**Platforms:** iPhone and iPad  
 **Tagline:** For work, meditation & sleep  
-**Pricing:** Free 3-day trial, then a single-tier subscription  
+**Pricing:** Free 3-day trial, then a monthly or yearly subscription  
 **Website:** [polarisfocus.com](https://polarisfocus.com)  
-**App Store:** [Polaris: focus, breathe, relax](https://apps.apple.com/app/polaris-focus/id6673886365)  
-**First Launch:** 2024
+**App Store:** [Polaris: focus, breathe, relax](https://apps.apple.com/app/polaris-focus/id6673886365)
 
 ## Key Differentiators
 
@@ -44,11 +43,11 @@ Polaris: focus, breathe, relax is built on Attentional Design™ (ATTEND™), a 
 - Attention and focus studies
 
 Research overview: [polarisfocus.com/science](https://polarisfocus.com/science)  
-Whitepaper: [polarisfocus.com/science](https://polarisfocus.com/science#whitepaper)
+Whitepaper: [polarisfocus.com/whitepaper](https://polarisfocus.com/whitepaper)
 
 ## Leadership
 
-Kaamos Labs is led by its co-founders, Victoria Rork (Co-Founder & Product Designer) and Anton Tyshko (Co-Founder & Systems Architect).
+Kaamos Labs is led by its co-founders, Victoria Rork (Co-Founder & Designer) and Anton Tyshko (Co-Founder & Systems Architect).
 
 **For more information:** [polarisfocus.com/vision](https://polarisfocus.com/vision)
 
@@ -56,10 +55,9 @@ Kaamos Labs is led by its co-founders, Victoria Rork (Co-Founder & Product Desig
 
 At [polarisfocus.com/press](https://polarisfocus.com/press):
 
-- Logo files (SVG and PNG) with usage guidelines
-- App screenshots
-- Research whitepaper and citations
-- Founders Q&A and company background
+- The Polaris app icon (PNG and SVG) with usage guidelines
+- Seven app screenshots as transparent PNGs, or all of them as one ZIP
+- Links to the science and vision pages
 
 In this repository, [`assets/screenshots/`](assets/screenshots/) holds the App Store set for Polaris: focus, breathe, relax (iPhone):
 

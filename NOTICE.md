@@ -6,7 +6,6 @@ This GitHub repository is maintained by Kaamos Labs for the purpose of:
 
 1. Establishing and documenting trademark rights in "Attentional Design™", "ATTEND™" and related marks
 2. Providing a public presence for the Polaris: focus, breathe, relax brand
-3. Facilitating compliance with open source disclosure requirements
 
 ## What This Repository Contains
 

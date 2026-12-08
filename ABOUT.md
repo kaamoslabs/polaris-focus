@@ -25,7 +25,7 @@ Polaris: focus, breathe, relax addresses these issues through Attentional Design
 - **Replaces countdowns with symbolic time:** a real meteorite breaks apart as the session runs, and every length is a range
 - **Reflects instead of scoring:** one question after each session, with no streaks, points or grades
 - **Reduces cognitive load:** a few meaningful choices (mode, size) and quiet guidance
-- **Protects attention:** Do not disturb in Focus mode, and nothing in the session that demands a response
+- **Protects attention:** nothing in the session demands a response
 - **Supports neurodivergence:** flexible pacing and sessions as short as about 5 minutes
 
 ## Origins
@@ -34,7 +34,7 @@ Developed by Kaamos Labs LLC, Polaris: focus, breathe, relax emerged from resear
 
 ## The Core Innovation
 
-Polaris represents time through a breaking-apart asteroid rather than numbers. Users choose a mode and a size, and the asteroid, a 3D scan of a real meteorite, slowly breaks apart as they focus. This creates progress without pressure, presence without performance anxiety. When the session ends, Polaris asks one question, and over time Your Polaris shows what helps and what gets in the way.
+Polaris represents time through a breaking-apart asteroid rather than numbers. Users choose a mode and a size, and the asteroid, a 3D scan of a real meteorite, slowly breaks apart as the session runs. This creates progress without pressure, presence without performance anxiety. When the session ends, Polaris asks one question, and over time Your Polaris shows what helps and what gets in the way.
 
 ## Who It's For
 

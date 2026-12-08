@@ -8,14 +8,14 @@ This repository is maintained by Kaamos Labs solely for:
 
 - Establishing and protecting trademark rights
 - Providing transparency about our intellectual property
-- Complying with disclosure requirements
+- Providing a public presence for the Polaris: focus, breathe, relax brand
 
 ## No Code Contributions Accepted
 
 We do not accept:
 
 - Code contributions or pull requests containing code
-- Feature requests or bug reports (please contact support through our website)
+- Feature requests or bug reports (please use the [feature request page](https://polarisfocus.com/feature-request) or contact [support](https://polarisfocus.com/support))
 - Documentation changes beyond legal notices
 - Any modifications to trademark or licensing documentation
 

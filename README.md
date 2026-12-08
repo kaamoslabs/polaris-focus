@@ -21,7 +21,7 @@ Use it to:
 
 Attention works two ways, and Polaris is built for both. Focus and Meditation are for the attention you direct. Relaxation is for the attention you let wander and refill.
 
-**Available on the App Store for iPhone.** Start with a free 3-day trial.
+**Available on the App Store for iPhone and iPad.** Start with a free 3-day trial.
 
 ## How It Works
 
@@ -46,7 +46,7 @@ Attention works two ways, and Polaris is built for both. Focus and Meditation ar
 ## What You Won't Find in Polaris
 
 - **No visible countdowns.** A dissolving asteroid gives you a gentle sense of time passing, without time anxiety.
-- **No streaks or pressure to keep up.** A short journal shows you how your own sessions go.
+- **No streaks or pressure to keep up.** Your own check-ins show how your sessions go.
 - **No performance pressure.** Focus for the time you have, and move on when the session ends.
 - **No excess stimulation.** A low-stimulation space lets distractions fade into the background.
 - **No unnecessary interruptions.** Nothing on screen competes for a glance.
@@ -60,8 +60,8 @@ See [FEATURES.md](FEATURES.md) for the full feature set and [CHANGELOG.md](CHANG
 - **Website** → [polarisfocus.com](https://polarisfocus.com)
 - **Features** → [polarisfocus.com/features](https://polarisfocus.com/features)
 - **Science & Research** → [polarisfocus.com/science](https://polarisfocus.com/science)
-- **Whitepaper** → [polarisfocus.com/science](https://polarisfocus.com/science#whitepaper)
-- **The Focus Group** → [polarisfocus.substack.com](https://polarisfocus.substack.com)
+- **Whitepaper** → [polarisfocus.com/whitepaper](https://polarisfocus.com/whitepaper)
+- **The Focus Group** → [polarisfocus.com/focusgroup](https://polarisfocus.com/focusgroup)
 - **Support** → [polarisfocus.com/support](https://polarisfocus.com/support)
 - **App Store** → [Polaris: focus, breathe, relax on the App Store](https://apps.apple.com/app/polaris-focus/id6673886365)
 
@@ -70,8 +70,8 @@ See [FEATURES.md](FEATURES.md) for the full feature set and [CHANGELOG.md](CHANG
 This repository exists to publicly establish and protect the **Attentional Design™** and **ATTEND™** trademarks and related intellectual property.
 
 - No application source code is included here. The screenshots in `assets/` are shown for reference only and are protected by copyright.
-- All written, visual, and conceptual materials are protected by copyright
-- All rights reserved by **Kaamos Labs LLC**
+- All written, visual, and conceptual materials are protected by copyright.
+- All rights reserved by **Kaamos Labs LLC**.
 
 See [LICENSE.md](LICENSE.md) and [TRADEMARK.md](TRADEMARK.md) for details.
 

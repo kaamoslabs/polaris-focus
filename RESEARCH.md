@@ -26,7 +26,7 @@ Meaning and reward stretch our focus, but the underlying limit remains. Making a
 
 ## Literature Map
 
-Twenty-two core references across seven fields, from foundational neuroscience to current work on attention spans.
+The twenty-two references cited in the whitepaper, grouped by field. The science page lists fifty-six references across ten fields: [polarisfocus.com/science](https://polarisfocus.com/science#references).
 
 ### D1 · Attention & Focus Research
 
@@ -114,7 +114,7 @@ American Psychological Association (2024, May 12). Speaking of Psychology Podcas
 
 Science shows attention works like a limited mental fuel: every ping, switch, or extra decision burns through it, leaving less for deep thinking. The whitepaper explores how neuroscience, psychology, and philosophy inform focus tools built around this reality.
 
-Read it, or listen to the 27-minute audio version, at [polarisfocus.com/science](https://polarisfocus.com/science#whitepaper).
+Read it, or listen to the 27-minute narrated edition, at [polarisfocus.com/whitepaper](https://polarisfocus.com/whitepaper).
 
 ## Research Framework
 
