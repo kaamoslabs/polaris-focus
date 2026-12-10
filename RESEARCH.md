@@ -2,41 +2,33 @@
 
 ## Scientific Basis
 
-Polaris Focus™ is grounded in research on attention, cognition, and human performance. Our framework – Attentional Design™ (ATTEND) – draws from neuroscience, psychology, and philosophy to create tools that enhance focus and reduce urgency.
+Polaris: focus, breathe, relax is grounded in research on attention, cognition, and human performance. Our framework, Attentional Design™ (ATTEND™), draws from neuroscience, psychology, and philosophy to create tools that respect attention and reduce urgency.
 
-## Core Findings
+## Key Findings
 
-### Attention is Finite
+Four results from cognitive science that Polaris is built around.
 
-Digital environments exploit our limits, scattering focus and increasing fatigue. Research shows that:
-- People touch their smartphone over 2,600 times a day
-- Digital interruptions fragment attention and reduce deep work
-- Every notification, distraction, or unnecessary choice consumes cognitive resources
+### F.01 Attention Is Limited
 
-### Time Anxiety Disrupts Focus
+Accuracy and speed fall the longer we hold attention on one demanding task. Even in simple lab tasks, performance drops as people stay on the same task for longer or as demands increase, showing that attention works like a limited mental resource. Studies of sustained attention and vigilance consistently find measurable declines over time, even when people are trying to stay fully engaged.
 
-Rigid timers and metrics create pressure that disrupts flow:
-- Countdowns increase time pressure and reduce presence
-- Experiential time reduces stress and supports immersion
-- Visual metaphors can replace numeric pressure
+### F.02 Task Switching Adds Cost
 
-### Flow is a State, Not a Schedule
+Every switch between tasks makes us slower and more error-prone. Frequently switching leads to slower reaction times and more errors than doing one task at a time, a pattern called a "switch cost." The brain must repeatedly unload one task set and load another, which draws on limited working memory and control resources and can hurt memory encoding.
 
-Deep focus emerges when challenge, skill, and attention align:
-- Flow requires reduced friction and protected boundaries
-- Tools that minimize cognitive load support immersion
-- Flow states are enhanced by symbolic rather than metric time
+### F.03 Multitasking Strains Control
 
-### Design Can Restore Balance
+Heavy multitaskers feel capable but test worse on focus and memory. Higher levels of media multitasking are linked to poorer cognitive control, reduced focus, and less efficient information processing. Objective tests usually show lower performance under divided attention than under single-task conditions.
 
-Interfaces can reduce noise, highlight signals, and protect attention:
-- Minimal cognitive load supports sustained focus
-- Gentle guidance replaces aggressive notifications
-- Visual anchors reduce decision fatigue
+### F.04 Motivation Helps but Doesn't Remove Limits
 
-## Key Research Areas
+Meaning and reward stretch our focus, but the underlying limit remains. Making a task more meaningful or rewarding can slow how quickly performance declines, because people invest more effort and control. Performance still tends to drop over time, suggesting that motivation can stretch but not erase resource limits in attention and cognitive control.
 
-### Attention & Focus
+## Literature Map
+
+The twenty-two references cited in the whitepaper, grouped by field. The science page lists fifty-six references across ten fields: [polarisfocus.com/science](https://polarisfocus.com/science#references).
+
+### D1 · Attention & Focus Research
 
 **Testing the Efficiency and Independence of Attentional Networks**  
 Fan, J., McCandliss, B. D., Sommer, T., Raz, A., & Posner, M. I. (2002). *Journal of Cognitive Neuroscience, 14*(3), 340–347.
@@ -47,7 +39,7 @@ Goleman, D. (2013). Harper.
 **The Attention System of the Human Brain**  
 Posner, M. I., & Petersen, S. E. (1990). *Annual Review of Neuroscience, 13*, 25–42.
 
-### Flow & Optimal Experience
+### D2 · Flow & Optimal Experience
 
 **Flow: The Psychology of Optimal Experience**  
 Csikszentmihalyi, M. (1990). Harper & Row.
@@ -61,7 +53,7 @@ Ulrich, M., Keller, J., & Grön, G. (2016). *Social Cognitive and Affective Neur
 **Team Flow is a Unique Brain State Associated with Enhanced Information Integration**  
 Shehata, M., et al. (2021). *eNeuro, 8*(5).
 
-### Mindfulness & Cognitive Training
+### D3 · Mindfulness & Cognitive Training
 
 **Meditation Experience is Associated with Differences in Default-Mode Network Activity**  
 Brewer, J. A., et al. (2011). *Proceedings of the National Academy of Sciences, 108*(50), 20254–20259.
@@ -72,7 +64,7 @@ Tang, Y.-Y., et al. (2007). *Proceedings of the National Academy of Sciences, 10
 **The Default Mode Network in Cognition: A Topographical Perspective**  
 Smallwood, J., et al. (2021). *Nature Reviews Neuroscience, 22*(8), 503–513.
 
-### Productivity & Deep Work
+### D4 · Productivity & Deep Work
 
 **Deep Work: Rules for Focused Success in a Distracted World**  
 Newport, C. (2016). Grand Central Publishing.
@@ -83,18 +75,18 @@ Gollwitzer, P. M. (1999). *American Psychologist, 54*(7), 493–503.
 **Daily Work-related Rumination and Well-being: A Two-week Diary Study**  
 Lee, S., & Kim, H. (2024). *Journal of Occupational Health Psychology*.
 
-### Digital Behavior & Screen Time
+### D5 · Digital Behavior & Screen Time
 
 **People Touch Their Smartphone Over 2,600 Times a Day**  
 The Brussels Times (2022, March 16).
 
-**Smartphone Usage Statistics – Average Screen Time**  
+**Smartphone Usage Statistics: Average Screen Time**  
 Exploding Topics (2025, January 8).
 
-**The Cost of Interrupted Work: More Speed and Stress**  
-Mark, G. (2023). *Attention Span: A Groundbreaking Way to Restore Balance, Happiness, and Productivity*.
+**Attention Span: A Groundbreaking Way to Restore Balance, Happiness and Productivity**  
+Mark, G. (2023). Hanover Square Press.
 
-### Neuroscience & Flow Research
+### D6 · Neuroscience & Flow Research
 
 **The Neuroscientific Basis of Flow: Learning Progress Guides Task Engagement**  
 Lu, H., van der Linden, D., & Bakker, A. B. (2025). *NeuroImage*.
@@ -105,7 +97,7 @@ van der Linden, D., Tops, M., & Bakker, A. B. (2021). *European Journal of Neuro
 **A Gradient of Childhood Self-control Predicts Health, Wealth, and Public Safety**  
 Moffitt, T. E., et al. (2011). *Proceedings of the National Academy of Sciences, 108*(7), 2693–2698.
 
-### Contemporary Analysis
+### D7 · Contemporary Analysis & Commentary
 
 **Time Anxiety: The Illusion of Urgency and a Better Way to Live**  
 Guillebeau, C. (2025). Crown Currency.
@@ -118,22 +110,23 @@ American Psychological Association (2024, May 12). Speaking of Psychology Podcas
 
 ## The Whitepaper
 
-Our full research framework is detailed in the Attentional Design™ whitepaper, which explores how neuroscience, psychology, and philosophy inform effective focus tools.
+**Attentional Design: A quiet rebellion against urgency** (Kaamos Labs, 2025)
 
-For the complete whitepaper and detailed research methodology, visit: [polarisfocus.com/science/](https://polarisfocus.com/science/)
+Science shows attention works like a limited mental fuel: every ping, switch, or extra decision burns through it, leaving less for deep thinking. The whitepaper explores how neuroscience, psychology, and philosophy inform focus tools built around this reality.
+
+Read it, or listen to the 27-minute narrated edition, at [polarisfocus.com/whitepaper](https://polarisfocus.com/whitepaper).
 
 ## Research Framework
 
-Attentional Design™ (ATTEND) translates research into practice through four core principles:
+Attentional Design™ (ATTEND™) translates research into practice through four core principles:
 
-1. **Symbolic Time** – Replace countdowns with visual metaphors
-2. **Reduced Cognitive Load** – Minimize decision fatigue
-3. **Gentle Guidance** – Support through subtle cues
-4. **Attention Protection** – Create boundaries that shield deep work
+1. **Symbolic Time:** replace countdowns with visual metaphors (answers F.01, F.04)
+2. **Reduced Cognitive Load:** minimize decision fatigue (answers F.01, F.03)
+3. **Gentle Guidance:** support through subtle cues (answers F.02)
+4. **Attention Protection:** create boundaries that shield deep work (answers F.02, F.03)
 
-Learn more: [Attentional Design](ATTENTIONAL_DESIGN.md) | [Features](FEATURES.md) | [Website](https://polarisfocus.com/science/)
+Learn more: [Attentional Design](ATTENTIONAL_DESIGN.md) | [Features](FEATURES.md) | [Science](https://polarisfocus.com/science)
 
 ---
 
-**Polaris Focus™** is a product of Kaamos Labs LLC.
-
+**Polaris: focus, breathe, relax** is a product of Kaamos Labs LLC.

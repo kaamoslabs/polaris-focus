@@ -2,11 +2,11 @@
 
 ## Supported Versions
 
-Security updates are provided for the current release of Polaris Focus™. Please ensure you are using the latest version available through official channels.
+Security updates are provided for the current release of Polaris: focus, breathe, relax. Please ensure you are using the latest version available through official channels.
 
 ## Reporting a Vulnerability
 
-We take security seriously. If you discover a security vulnerability in Polaris Focus™, please report it responsibly.
+We take security seriously. If you discover a security vulnerability in Polaris: focus, breathe, relax, please report it responsibly.
 
 ### How to Report
 
@@ -32,10 +32,10 @@ For security-related concerns, please contact us through our support channels at
 ### Scope
 
 This security policy applies to:
-- The Polaris Focus™ application
+- The Polaris: focus, breathe, relax application
 - Any associated services or infrastructure operated by Kaamos Labs
 
-Please note: This repository does not contain source code. Security disclosures should focus on issues in the Polaris Focus™ application itself.
+Please note: This repository does not contain source code. Security disclosures should focus on issues in the Polaris: focus, breathe, relax application itself.
 
 ### Out of Scope
 
@@ -56,5 +56,5 @@ Once a security issue is resolved, we may publicly disclose the vulnerability an
 
 ## Thank You
 
-Thank you for helping to keep Polaris Focus™ secure. We appreciate your responsible disclosure and commitment to protecting our users.
+Thank you for helping to keep Polaris: focus, breathe, relax secure. We appreciate your responsible disclosure and commitment to protecting our users.
 
